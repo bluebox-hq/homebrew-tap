@@ -8,23 +8,23 @@ class Bluebox < Formula
     depends_on macos: :monterey
 
     on_arm do
-      url "https://github.com/bluebox-hq/bluebox-cli/releases/download/v1.14.1/bluebox_1.14.1_darwin_arm64.tar.gz"
-      sha256 "d6f3bfb629a240a92f6cda7356e7c7303ff4b8c406e2c9728b0b531d1da1d70c"
+      url "https://github.com/bluebox-hq/bluebox-cli/releases/download/v1.15.0/bluebox_1.15.0_darwin_arm64.tar.gz"
+      sha256 "b2d9ff780ae079115a85f7cb7de48682a5f7b17a06fe81bff44f8a34d8e77bcc"
     end
     on_intel do
-      url "https://github.com/bluebox-hq/bluebox-cli/releases/download/v1.14.1/bluebox_1.14.1_darwin_amd64.tar.gz"
-      sha256 "9c805954fa63a115755b5547a4631eb018b8a5fa10f09be8391695f53e52b35d"
+      url "https://github.com/bluebox-hq/bluebox-cli/releases/download/v1.15.0/bluebox_1.15.0_darwin_amd64.tar.gz"
+      sha256 "2287b06e69b2a040076bf53d050edea9309d1e0c74aa122755cc60fb41647201"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bluebox-hq/bluebox-cli/releases/download/v1.14.1/bluebox_1.14.1_linux_arm64.tar.gz"
-      sha256 "e55e73268559d17fa084f1f1a1eff7f39ba0dc412a8ccb89409a9bfc5c5c51d3"
+      url "https://github.com/bluebox-hq/bluebox-cli/releases/download/v1.15.0/bluebox_1.15.0_linux_arm64.tar.gz"
+      sha256 "2865ae21ab524934a1938e5ec740e086b902a0a539a1aab48a284763b22a01b2"
     end
     on_intel do
-      url "https://github.com/bluebox-hq/bluebox-cli/releases/download/v1.14.1/bluebox_1.14.1_linux_amd64.tar.gz"
-      sha256 "d2ceaaff0953f6287d7f14e3a5b3729ec6e5438549f176f311c6353081d4621d"
+      url "https://github.com/bluebox-hq/bluebox-cli/releases/download/v1.15.0/bluebox_1.15.0_linux_amd64.tar.gz"
+      sha256 "72b4d6f4a9fffc3d6fa7a9f15ba904aa5a6ad89980682029b474a41905ea4e79"
     end
   end
 
